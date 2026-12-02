@@ -66,7 +66,7 @@ function typeClass(t){
   if(t.includes("notice")||t.includes("registration")||t.includes("form")
      ||t.includes("holiday")||t.includes("fee")) return "notice";
   if(t.includes("seminar")||t.includes("workshop")||t.includes("event")
-     ||t.includes("fest")||t.includes("tour"))||t.includes("icpc"))
+     ||t.includes("fest")||t.includes("tour")||t.includes("icpc")
      ||t.includes("iupc")) return "event";
   return "other";
 }
